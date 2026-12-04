@@ -1,0 +1,19 @@
+# База данных и вложения (личные данные)
+taskboard.db
+attachments/
+
+# Виртуальное окружение
+.venv/
+venv/
+env/
+
+# Мусор сборки PyInstaller
+build/
+dist/
+*.spec
+__pycache__/
+*.pyc
+
+# Системный мусор
+.DS_Store
+Thumbs.db
