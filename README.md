@@ -12,7 +12,7 @@
 
 1. **Клонируйте репозиторий:**
    ```bash
-   git clone https://github.com/ТВОЙ_НИК/TaskBoard.git
+   https://github.com/Egorik1102/TaskBoard.git
    cd TaskBoard
 
     Создайте виртуальное окружение и активируйте его:
